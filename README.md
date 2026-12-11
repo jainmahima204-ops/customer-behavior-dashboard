@@ -77,7 +77,7 @@ Developed an interactive dashboard featuring:
 
 ## Dashboard Preview
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Key Performance Indicators
 
